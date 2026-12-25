@@ -1,3 +1,4 @@
+
 name: Update Profile Stats
 
 on:
@@ -37,9 +38,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
+
           if ! git diff --cached --quiet; then
-  git commit -m "Update GitHub profile stats"
-  git push
-else
-  echo "No changes to GitHub profile stats."
-fi
+            git commit -m "Update GitHub profile stats"
+            git push
+          else
+            echo "No changes to GitHub profile stats."
+          fi
